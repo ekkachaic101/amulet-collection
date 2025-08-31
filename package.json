@@ -1,0 +1,10 @@
+{
+  "name": "amulet-collection",
+  "dependencies": {
+    "next": "13.5.4",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "tailwindcss": "^3.3.3",
+    "@supabase/supabase-js": "^2.28.0"
+  }
+}
